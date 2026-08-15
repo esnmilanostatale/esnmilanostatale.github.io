@@ -26,6 +26,8 @@ see, so:
 - Lowercase-kebab filenames, no spaces, no underscores. Don't put the scope in the filename — the
   directory already carries it.
 - Reuse an existing name if one fits, rather than inventing a synonym for it.
+- Documents that get revised carry their edition year (`...-2023.pdf`). A new edition is a new file,
+  never an overwrite — the old one may still be what someone's link is about.
 - Link to the Pages URL, **not** to `raw.githubusercontent.com/.../<branch>/...`. Pages URLs
   survive branch renames; raw URLs don't, and raw is rate-limited and not meant for hotlinking.
 - Record the file and its public URL in the asset list when you add it.
@@ -37,8 +39,8 @@ see, so:
 - Record where each file came from when adding it, and link the owner's own published source
   instead whenever that is an option — a mirror can go stale without anyone here noticing.
 - Mirror only what someone actually needs. This is not a place to reproduce ESN's brand portal.
-- Check the current ESN Visual Identity Manual before adding a mark, and don't alter one beyond the
-  variants it sanctions.
+- Check the [Visual Identity Manual](international/visual-identity-manual-2023.pdf) before adding a
+  mark, and don't alter one beyond the variants it sanctions.
 
 ## Assets
 
@@ -64,6 +66,10 @@ Every variant is derived from its colour original by recolouring the visible pix
 alpha channel untouched, so all of them are pixel-aligned with their source. Derive new ones the
 same way rather than re-exporting by hand, or they will drift.
 
+This is the set the Visual Identity Manual sanctions (p. 14, *Secondary Logotypes*): full colour
+preferred, black and white as the monochrome alternatives, colour-on-black for dark backgrounds.
+Anything outside it — a recoloured star, a two-tone lockup — is off-brand, so don't add one.
+
 ### ESN Milano Statale
 
 | File | URL |
@@ -82,9 +88,15 @@ All 600×334, transparent background.
 | `international/star.png` | <https://esnmilanostatale.github.io/international/star.png> |
 | `international/star-white.png` | <https://esnmilanostatale.github.io/international/star-white.png> |
 | `international/star-black.png` | <https://esnmilanostatale.github.io/international/star-black.png> |
+| `international/visual-identity-manual-2023.pdf` | <https://esnmilanostatale.github.io/international/visual-identity-manual-2023.pdf> |
 
-All 2268×2269, transparent background. The star carries no section identity, which is why it lives
-here rather than under `milano-statale/`.
+The stars are 2268×2269 with a transparent background. The star carries no section identity, which
+is why it lives here rather than under `milano-statale/`.
+
+The manual is ESN International's own brand rulebook — 33 pages, last revised February 2023 — and
+governs everything else in this store. It is mirrored here for convenience, not owned by us: the
+manual points to the ESN Wiki as the home of the ESN Brand Package, so check there for a newer
+edition before treating this copy as current.
 
 ## Usage
 
