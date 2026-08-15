@@ -40,6 +40,70 @@ see, so:
 - Check the current ESN Visual Identity Manual before adding a mark, and don't alter one beyond the
   variants it sanctions.
 
+## Assets
+
+| Name | What it is |
+| --- | --- |
+| `logo.png` | full logo — star plus wordmark — in brand colours, for light backgrounds |
+| `logo-dark.png` | the same, with a white wordmark, for dark backgrounds |
+| `logo-white.png` | the whole logo in white only |
+| `logo-black.png` | the whole logo in black only |
+| `star.png` | the star mark alone, no wordmark, in brand colours |
+| `star-white.png` | the star in white only |
+| `star-black.png` | the star in black only |
+
+**`-dark` and `-white` are not the same axis.** `-dark` means *for dark backgrounds* and keeps the
+star in full colour — that is the one you want for dark mode. `-white` and `-black` are single-ink
+versions for places that can't carry colour at all: one-colour printing, engraving, embroidery,
+watermarks, or a busy photo background.
+
+`star.png` needs no `-dark` variant: it is all brand colours with a transparent centre, so it works
+on any background.
+
+Every variant is derived from its colour original by recolouring the visible pixels and leaving the
+alpha channel untouched, so all of them are pixel-aligned with their source. Derive new ones the
+same way rather than re-exporting by hand, or they will drift.
+
+### ESN Milano Statale
+
+| File | URL |
+| --- | --- |
+| `milano-statale/logo.png` | <https://esnmilanostatale.github.io/milano-statale/logo.png> |
+| `milano-statale/logo-dark.png` | <https://esnmilanostatale.github.io/milano-statale/logo-dark.png> |
+| `milano-statale/logo-white.png` | <https://esnmilanostatale.github.io/milano-statale/logo-white.png> |
+| `milano-statale/logo-black.png` | <https://esnmilanostatale.github.io/milano-statale/logo-black.png> |
+
+All 600×334, transparent background.
+
+### ESN International
+
+| File | URL |
+| --- | --- |
+| `international/star.png` | <https://esnmilanostatale.github.io/international/star.png> |
+| `international/star-white.png` | <https://esnmilanostatale.github.io/international/star-white.png> |
+| `international/star-black.png` | <https://esnmilanostatale.github.io/international/star-black.png> |
+
+All 2268×2269, transparent background. The star carries no section identity, which is why it lives
+here rather than under `milano-statale/`.
+
+## Usage
+
+In Markdown, GitHub picks the right variant automatically:
+
+```markdown
+![ESN Milano Statale](https://esnmilanostatale.github.io/milano-statale/logo.png#gh-light-mode-only)
+![ESN Milano Statale](https://esnmilanostatale.github.io/milano-statale/logo-dark.png#gh-dark-mode-only)
+```
+
+In HTML, use `<picture>`:
+
+```html
+<picture>
+  <source srcset="https://esnmilanostatale.github.io/milano-statale/logo-dark.png" media="(prefers-color-scheme: dark)">
+  <img src="https://esnmilanostatale.github.io/milano-statale/logo.png" alt="ESN Milano Statale">
+</picture>
+```
+
 ## Deployment
 
 Every push to `main` is published by [`.github/workflows/pages.yml`](.github/workflows/pages.yml),
